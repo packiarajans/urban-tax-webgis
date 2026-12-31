@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+# env / secrets
+.env
+*.env
+!.env.example
+# build output
+dist/
+build/
+# logs
+*.log
+npm-debug.log*
+# editor
+.vscode/
+.idea/
+.DS_Store
+# data dumps
+*.dump
+*.sql.bak
+
+# secrets: live PostgREST config (keep .example only)
+postgrest/postgrest.conf

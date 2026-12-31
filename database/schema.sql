@@ -1,0 +1,1 @@
+-- DEPRECATED: replaced by database/01_schema.sql .. 06_triggers.sql (run via run_all.sql). Safe to delete.

@@ -1,0 +1,22 @@
+## PostgREST configuration — Urban Tax WebGIS (TEMPLATE — copy to postgrest.conf and fill in)
+## Run:  postgrest postgrest/postgrest.conf
+
+## Connects as the authenticator role. Percent-encode special chars in the password
+## (e.g. $ -> %24) because this is a URI.
+db-uri = "postgres://authenticator:YOUR_AUTHENTICATOR_PASSWORD@localhost:5432/urban_tax"
+
+## Only this schema is exposed over HTTP.
+db-schemas = "public"
+
+## Role used before a valid JWT is presented (can only call /rpc/login).
+db-anon-role = "anon"
+
+## MUST equal app.jwt_secret in the DB and JWT_SECRET in backend/.env.
+jwt-secret = "YOUR_LONG_RANDOM_SECRET_MIN_32_CHARS"
+
+## Listen address / port (frontend calls this).
+server-host = "127.0.0.1"
+server-port = 3005
+
+## Number of open DB connections.
+db-pool = 10

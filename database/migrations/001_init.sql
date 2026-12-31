@@ -1,0 +1,1 @@
+-- DEPRECATED: schema now lives in 01_schema.sql .. 06_triggers.sql. Safe to delete.
